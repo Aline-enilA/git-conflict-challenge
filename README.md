@@ -1,2 +1,1 @@
-# git-conflict-challenge
-Quête GIT 1.6
+Je modifie ici la première ligne de mon README pour le challenge de la quete git 1.6
